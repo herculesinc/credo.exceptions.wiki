@@ -31,3 +31,14 @@ Welcome to the credo.exceptions wiki!
 | Registry Reward | 60x       | 0x - 40x       | Depends on the transaction volume |
 | PoW Reward      | 6.3x      | 0x - 5x        | Depends on leader's hashing power |
 | **Total**       | **86.3x** | **15x - 55x**  | |
+
+## Reward Allocation
+
+| W/G     | TPS      | Total Reward | Pool Share | % |
+| ------- | :------: | :----------: | :-----: |
+| 0.001%  | 1        | 16.54x       | 15.79x   |
+| 0.001%  | 10       | 21.85x       | 19.17x   |
+| 0.001%  | 100      | 39.84x       | 32.76x   |
+| 0.1%    | 1        | 17.54x       | 15.79x   |
+| 0.1%    | 10       | 22.84x       | 19.17x   |
+| 0.1%    | 100      | 40.84x       | 32.76x   |
