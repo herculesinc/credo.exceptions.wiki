@@ -2,7 +2,7 @@ Welcome to the credo.exceptions wiki!
 
 ## PoW Reward
 
-| W/G     | 50x⋅(W/G) | Multiplier | Reward |
+| W/G     | 50x⋅(W/G) | Multiplier | PoW Reward |
 | ------- | -------- | :--------: | :-----: |
 | 0.001%  | 0.0005x  | 500.9      | 0.25x   |
 | 0.01%   | 0.005x   | 112.2      | 0.56x   |
