@@ -27,7 +27,7 @@ Welcome to the credo.exceptions wiki!
 | Component       | Max Value | Expected Value | Notes  |
 | --------------- | :-------: | :------------: | ------ |
 | Base Reward     | 10x       | 10x            | |
-| Vote Reward     | 10x       | 0x - 10x       | Depends on the number cast votes |
+| Vote Reward     | 10x       | 0x - 10x       | Depends on the number of cast votes |
 | Registry Reward | 60x       | 0x - 40x       | Depends on the transaction volume |
 | PoW Reward      | 6.3x      | 0x - 5x        | Depends on leader's hashing power |
 | **Total**       | **86.3x** | **15x - 55x**  | |
