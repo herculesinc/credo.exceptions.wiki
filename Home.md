@@ -13,7 +13,7 @@ Welcome to the credo.exceptions wiki!
 
 ## Registry Reward
 
-| N       | M       | Implied tps | Tx/Microblock | Registry Reward  |
+| M       | N       | Implied tps | Tx/Microblock | Registry Reward  |
 | ------- | ------- | :---------: | :-----------: | :-----: |
 | 300     | 300     | 1           | 12            | 1.3x    |
 | 3,000   | 3,000   | 10          | 120           | 6.6x    |
