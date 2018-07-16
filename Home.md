@@ -2,13 +2,14 @@ Welcome to the credo.exceptions wiki!
 
 ## PoW Reward
 
-| Reward         | Max Value | Expected Reward | Notes  |
-| -------------- | --------- | --------------- | ------ |
-| Handoff        | 75x       | 22x - 24x       | Probability of max reward >2% |
-| Vote Recording | 10x       | 5x - 10x        |        |
-| Tx Validation  | 64x       | 0x - 15x        | Driven by transaction volume  |
-| Proof-of-work  | 7x        | 0x - 5x         |        |
-| **Total**      | **156x**  | **27x - 54x**   |        |
+| W/G     | 50x⋅(W/G) | Multiplier | Reward |
+| ------- | -------- | :--------: | :-----: |
+| 0.001%  | 0.0005x  | 500.9      | 0.25x   |
+| 0.01%   | 0.005x   | 112.2      | 0.56x   |
+| 0.1%    | 0.05x    | 25.0       | 1.25x   |
+| 1%      | 0.5x     | 5.4        | 2.7x    |
+| 10%     | 5.0x     | 1.1        | 5.3x    |
+| 25%     | 12.5x    | 0.5        | 6.2x    |
 
 
 ## Registry Reward
